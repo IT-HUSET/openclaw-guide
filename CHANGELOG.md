@@ -3,6 +3,13 @@
 All notable guide content updates are documented here.
 This changelog tracks documentation changes — not OpenClaw releases themselves.
 
+## 2026-11-30 — OpenClaw 2026.11.10 → 2026.11.12
+
+- Reviewed OpenClaw 2026.11.11 and 2026.11.12 (mostly reliability fixes for updates, backups, memory and messaging). The guide baseline is now 2026.11.12.
+- Feature Atlas: added a row for owner sender permissions aligned with the Control UI. Verified owners in `commands.ownerAllowFrom` on Discord, Telegram, Google Chat and Slack get operator permissions. Signal and WhatsApp keep owner-only commands without operator permissions.
+- Security review checklist: added a "Version ≥ 2026.11.12" item covering zsh approval binding, the IPv6 SSRF allowlist, and Teams media roots.
+- No pending cleanup items were resolved by these releases, and no extension code changed. I could not run `hugo --gc` because Hugo isn't installed in this environment.
+
 ## 2026-11-26 — OpenClaw 2026.11.7 → 2026.11.10
 
 - Version bump only — no guide content changes needed
