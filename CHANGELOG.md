@@ -3,6 +3,10 @@
 All notable guide content updates are documented here.
 This changelog tracks documentation changes — not OpenClaw releases themselves.
 
+## 2026-12-11 — OpenClaw 2026.12.4 → 2026.12.8
+
+- Version bump only — no guide content changes needed
+
 ## 2026-12-07 — OpenClaw 2026.12.2 → 2026.12.4
 
 - Version bump only — no guide content changes needed
