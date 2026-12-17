@@ -142,6 +142,7 @@ Evaluate each area using the collected data:
 - [ ] Version ≥ 2026.11.12 (zsh approval binding, IPv6 SSRF allowlist, Teams media roots)
 - [ ] Version ≥ 2026.12.4 (scheduled-work permissions, sandbox boundaries, shell approval binding, tar hardening)
 - [ ] Version ≥ 2026.12.8 (session-bound tool policies, WhatsApp sender limits, reset ends sharing)
+- [ ] Version ≥ 2026.12.14 (approval relaxation rejected, sandbox git host-command block, final-args approval)
 - [ ] Version compared against guide baseline (`.guide-version`)
 
 ### 2. Security Baseline (Phase 3)
