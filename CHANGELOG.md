@@ -3,6 +3,12 @@
 All notable guide content updates are documented here.
 This changelog tracks documentation changes — not OpenClaw releases themselves.
 
+## 2026-12-28 — OpenClaw 2026.12.20 → 2026.12.22
+
+- Bumped the guide baseline to OpenClaw 2026.12.22. The 2026.12.21 and 2026.12.22 releases are mostly stability and reliability fixes, with no config or CLI changes that affect the guide's procedures.
+- Added a security-review checklist item for 2026.12.22. It covers non-owner outbound call restrictions, Docker settings that can no longer be overridden, and revoked admin grants being respected.
+- Pending Cleanup: no tracked issues were resolved in these releases. I made no other improvement-scan edits, and I did not run `hugo` or the extension tests. The edits were version strings and one checklist line.
+
 ## 2026-12-24 — OpenClaw 2026.12.17 → 2026.12.20
 
 - Version bump only — no guide content changes needed

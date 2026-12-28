@@ -144,6 +144,7 @@ Evaluate each area using the collected data:
 - [ ] Version ≥ 2026.12.8 (session-bound tool policies, WhatsApp sender limits, reset ends sharing)
 - [ ] Version ≥ 2026.12.14 (approval relaxation rejected, sandbox git host-command block, final-args approval)
 - [ ] Version ≥ 2026.12.17 (ambiguous allowlist commands need approval, backslash executable fix)
+- [ ] Version ≥ 2026.12.22 (non-owner outbound call limits, Docker override blocked, revoked admin respected)
 - [ ] Version compared against guide baseline (`.guide-version`)
 
 ### 2. Security Baseline (Phase 3)
